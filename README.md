@@ -1,7 +1,10 @@
-# Assinatura de e-mail
+# Assinaturas de e-mail — Meep By Ingresse
 
-Imagem hospedada via GitHub Pages para a assinatura do Gmail.
+Imagens hospedadas via GitHub Pages para assinatura do Gmail.
 
-https://rmouraa.github.io/assinatura/assinatura-rafael-moura.png
+| Pessoa | Link |
+|---|---|
+| Rafael Moura | https://rmouraa.github.io/assinatura/assinatura-rafael-moura.png |
+| Gustavo Magalhães | https://rmouraa.github.io/assinatura/assinatura-gustavo-magalhaes.jpg |
 
-**Não renomear nem apagar o arquivo** — quebra a assinatura em todos os e-mails enviados.
+**Não renomear nem apagar os arquivos** — quebra a assinatura em todos os e-mails enviados.
